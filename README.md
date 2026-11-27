@@ -1,55 +1,16 @@
-# Hello! I'm Dobre Gabriel 👋
-
 <div align="center">
-<img hight="300" width="700" alt="GIF" align="center" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3b2J4aWN6bThoZzhlMnk1eTI3ZXhiOGJmNGRrNGg5MWt6ajdna3R5NyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xT0BKpqAaJczduXXJ6/giphy.gif">
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWtqbDA3eDFoZzU0MXlzNmVoajJoYjNseW5hZTc0YmFyc3VpOHIzYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4Zgy9QqzWU8C3ugvCa/giphy.gif" width="25%" align="right" />
+<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=40&duration=4000&pause=300&color=00FF41&center=true&vCenter=true&multiline=true&repeat=false&random=false&width=1500&height=140&lines=Hi%2C;I'm+Dobre+Gabriel%2C+a+Cybersecurity+Enthusiast%2C+nice+to+meet+you+%F0%9F%A4%96" width="70%" />
+<br><br>
+<pre>
+    💼 Founder NEFI OS • Lead Developer
+    💻 Cybersecurity Architect • Blue Teamer
+    📖 Building Secure Systems • Linux Nerd
+</pre>
+<br>
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3BmaXo4Mzg5b3h5b2IwNmExMWI2ajBkeG5yNXQ5eXVvdW5waGdpbyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/MCRQ0Nkn4KfeQDdM7N/giphy.gif" height="40" />
+<br><br>
+
+[![](https://img.shields.io/badge/Portfolio-1f6feb)](https://dobregabriel.github.io/)
+[![](https://img.shields.io/badge/NEFIOS-1f6feb)](https://github.com/NEFI-OS/NEFI-OS)
 </div>
-
-</br>
-</br>
-</br>
-
-
-
-I'm a SOC Analyst student throught ITS ICT Piemonte, with a huge passion for cybersecurity, i thrive to learn as much as i can hoping to become a cybersecurity architect. Every project i make is made from the ground up, from planning and designing ways to protect the sensitive data of the people. 
-
-
----
-## My Website Portfolio
-
-<div align="center">
- <a href="https://dobregabriel.github.io/" target="blank">
-<img hight="400" width="900" alt="GIF" align="center" src="https://github.com/DobreGabriel/DobreGabriel/blob/main/Screenshot%20from%202026-05-15%2021-08-38.png?raw=true">
-</div>
-
----
-
-## My Toolkit 🛠
-
-[![My Skills](https://skillicons.dev/icons?i=docker,aws,azure,python,c,elasticsearch,kali,linux,mysql,powershell,vscode,)](https://skillicons.dev)
-
----
-
-## STATS
-
-<div align="center">
-
-<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DobreGabriel&theme=github_dark" />
-
-</div>
-
-<div align="center">
-
-<img height="155em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DobreGabriel&theme=github_dark" />
-<img height="155em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DobreGabriel&theme=github_dark" />
-
-</div>
-
-<div align="center">
-
-<img height="155em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DobreGabriel&theme=github_dark" />
-<img height="155em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DobreGabriel&theme=github_dark" />
-
-</div>
-
-
-
