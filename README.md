@@ -12,5 +12,5 @@
 <br><br>
 
 [![](https://img.shields.io/badge/Portfolio-1f6feb)](https://dobregabriel.github.io/)
-[![](https://img.shields.io/badge/NEFIOS-1f6feb)](https://github.com/NEFI-OS/NEFI-OS)
+[![](https://img.shields.io/badge/NEFIOS-1f6feb)](https://github.com/nefios/NEFI-OS)
 </div>
